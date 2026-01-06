@@ -123,19 +123,19 @@ Optimization results for a 6-DOF manipulator: The upper figure visualizes the sa
             <p>
   A general trend observed is that, even within the same joint structure, increasing reachability often results in placing two DOFs near the origin (shoulder), one Pitch or Roll joint at the intermediate position (elbow), and three DOFs at the end-effector (wrist).
   The specific joint configurations are discussed below.
-  \textcolor{magenta}{PRRY} exhibits both high overall reachability and low required torque.
-  In particular, \textcolor{magenta}{PRRY} has low torque around the $y$-axis, while \textcolor{cyan}{RPPY} has low torque around the $x$-axis.
-  \textcolor{red}{RPYP} places the Yaw joint in the middle, allowing the end-effector to achieve various postures.
+  <span class="text-magenta">PRRY</span> exhibits both high overall reachability and low required torque.
+  In particular, <span class="text-magenta">PRRY</span> has low torque around the y-axis, while <span class="text-cyan">RPPY</span> has low torque around the x-axis.
+  <span class="text-red">RPYP</span> places the Yaw joint in the middle, allowing the end-effector to achieve various postures.
   However, its reachability is reduced in positions close to the body.
   This structure reflects a conflict between two motives, resulting in an indecisive configuration.
   One aims to determine the 3D orientation with the initial RPY and place a Pitch joint in the middle.
   The other seeks to allocate all three RPY degrees of freedom to the end-effector.
-  \textcolor{green}{YPPY} has two consecutive Pitch joints after a Yaw joint, making it susceptible to gravitational effects.
+  <span class="text-green">YPPY</span> has two consecutive Pitch joints after a Yaw joint, making it susceptible to gravitational effects.
   However, its overall reachability remains quite high.
   This configuration is used in manipulators such as ALOHA, COBOTTA, and xArm 6.
   Manipulators mounted on quadruped robot platforms like Boston Dynamics' Spot also share this structure.
-  \textcolor{orange}{YPPP} is the configuration adopted by ARX and myCobot.
-  Similar to \textcolor{green}{YPPY}, it is directly influenced by gravitational effects.
+  <span class="text-orange">YPPP</span> is the configuration adopted by ARX and myCobot.
+  Similar to <span class="text-green">YPPY</span>, it is directly influenced by gravitational effects.
   With three consecutive Pitch joints, its reachability is relatively low, but it offers the simplest and most intuitive kinematics.
             </p>
             <div align="center" class="row mt-4 mb-4">
@@ -156,14 +156,14 @@ Optimization results for a 7-DOF manipulator: The upper figure visualizes the sa
   While two degrees of freedom are concentrated near the origin (shoulder) and three degrees of freedom at the end-effector (wrist), as in the 6-DOF case, there are two distinct approaches for distributing the remaining two degrees of freedom: one where they are grouped around the elbow, dividing the entire linkage into a 1:1 ratio, and another where they are distributed more evenly in a 1:1:1 ratio.
 
   The specific joint configurations are discussed below.
-  \textcolor{magenta}{PRRY} exhibits both high reachability and low required torque, consistent with the results from the 6-DOF case.
+  <span class="text-magenta">PRRY</span> exhibits both high reachability and low required torque, consistent with the results from the 6-DOF case.
   As the degrees of freedom at the end-effector increase, reachability improves, but the required torque also increases.
-  \textcolor{cyan}{YPRR} is a modification of the 6-DOF \textcolor{magenta}{PRRY} with an additional Yaw joint at the base.
-  Since the first Yaw joint does not experience significant torque, the required torque remains nearly the same as in the 6-DOF \textcolor{magenta}{PRRY}, while reachability is improved.
-  \textcolor{orange}{YPPP}, \textcolor{green}{YPPY}, and \textcolor{red}{YPYP} have simple and intuitive joint structures, but as in the 6-DOF case, are more directly affected by gravitational effects.
-  All three exhibit similar performance, but among them, \textcolor{red}{YPYP} has the lowest torque requirements.
-  \textcolor{red}{YPYP} is one of the most common structures in industrial robots, and manipulators such as Franka Emika Panda, Sawyer, and Kinova Gen3 adopt similar configurations.
-  Additionally, a robot with the \textcolor{lime}{YPRP} structure is the Robai Cyton Gamma.
+  <span class="text-cyan">YPRR</span> is a modification of the 6-DOF <span class="text-magenta">PRRY</span> with an additional Yaw joint at the base.
+  Since the first Yaw joint does not experience significant torque, the required torque remains nearly the same as in the 6-DOF <span class="text-magenta">PRRY</span>, while reachability is improved.
+  <span class="text-orange">YPPP</span>, <span class="text-green">YPPY</span>, and <span class="text-red">YPYP</span> have simple and intuitive joint structures, but as in the 6-DOF case, are more directly affected by gravitational effects.
+  All three exhibit similar performance, but among them, <span class="text-red">YPYP</span> has the lowest torque requirements.
+  <span class="text-red">YPYP</span> is one of the most common structures in industrial robots, and manipulators such as Franka Emika Panda, Sawyer, and Kinova Gen3 adopt similar configurations.
+  Additionally, a robot with the <span class="text-lime">YPRP</span> structure is the Robai Cyton Gamma.
             </p>
             <div align="center" class="row mt-4 mb-4">
               <div class="col-lg-10 offset-lg-1">

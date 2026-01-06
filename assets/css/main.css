@@ -61,3 +61,27 @@ a:hover > img {
 .rounded-button {
     border-radius: 50px;
 }
+
+.text-magenta {
+  color: magenta;
+}
+
+.text-cyan {
+  color: cyan;
+}
+
+.text-red {
+  color: red;
+}
+
+.text-green {
+  color: green;
+}
+
+.text-orange {
+  color: orange;
+}
+
+.text-lime {
+  color: lime;
+}
