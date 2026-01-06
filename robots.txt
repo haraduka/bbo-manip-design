@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haraduka.github.io/bbo-manip-design/sitemap.xml

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- TODO change title -->
+    <title>
+      Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization
+    </title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XJ0NHR591"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-1XJ0NHR591');
+    </script>
+
+    <link rel="canonical" href="https://haraduka.github.io/bbo-manip-design">
+    <meta property="og:url"           content="https://haraduka.github.io/bbo-manip-design" />
+    <meta property="og:type"          content="website" />
+    <meta property="og:title"         content="
+      Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization
+    " />
+    <meta property="og:description"   content="
+      Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization
+    " />
+    <meta property="og:image" content="https://haraduka.github.io/bbo-manip-design/assets/img/banner.png" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-8 offset-lg-2 col-md-12">
+          <div class="text-center">
+            <h1 class="mt-5"><b>Analysis of Various Manipulator Configurations</b></h1>
+            <h2 class="mt-3"><b>Based on Multi-Objective Black-Box Optimization</b></h2>
+            <h4 class="mt-4 conf"><b>Advanced Robotics</b></h4>
+            <ul class="list-inline mt-4">
+              <li class="list-inline-item"><a href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a></li>
+              <li class="list-inline-item ml-4"><a href="https://keitayoneda.github.io" target="_blank">Keita Yoneda</a></li>
+              <li class="list-inline-item ml-4">Takahiro Hattori</li>
+              <li class="list-inline-item ml-4"><a href="https://shin0805.github.io/" target="_blank">Shintaro Inoue</a></li>
+              <li class="list-inline-item ml-4">Kei Okada</li>
+              <li class="mt-2">
+                JSK Robotics Laboratory, The University of Tokyo, Japan
+              </li>
+            </ul>
+            <ul class="list-inline mt-4">
+              <!-- Arxiv Link -->
+              <li class="list-inline-item">
+                <a href="TODO" target="_blank" class="btn btn-dark rounded-button">
+                  <img class="button-icon" src="assets/css/arxiv-logomark-small@2x.png" alt="arXiv" style="width: 20px; height: 20px; margin-right: 5px;"> arXiv
+                </a>
+              </li>
+              <!-- Paper Link -->
+              <li class="list-inline-item">
+                <a href="https://www.tandfonline.com/doi/full/10.1080/01691864.2025.2607670" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-file-pdf button-icon"></i> Paper
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-lg-10 offset-lg-1">
+              <p>
+    Various 6-degree-of-freedom (DOF) and 7-DOF manipulators have been developed to date.
+    Over a long history, their joint configurations and link length ratios have been determined empirically.
+    In recent years, the development of robotic foundation models has become increasingly active, leading to the continuous proposal of various manipulators to support these models.
+    However, none of these manipulators share exactly the same structure, as the order of joints and the ratio of link lengths differ among robots.
+    Therefore, in order to discuss the optimal structure of a manipulator, we performed multi-objective optimization from the perspectives of end-effector reachability and joint torque.
+    We analyze where existing manipulator structures stand within the sampling results of the optimization and provide insights for future manipulator design.
+              </p>
+            </div>
+          </div>
+
+          <div align="center" class="row mt-4 mb-4">
+            <div class="col-lg-6 offset-lg-3">
+              <img src="assets/img/concept.png" class="img-fluid">
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Design of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization</h4>
+            <p>
+ This study parametrizes joint types and link lengths, automatically generates URDFs, and performs multi-objective optimization from the perspectives of end-effector reachability and joint torque to discuss the structures of various manipulators.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/overview.png" class="img-fluid">
+              </div>
+            </div>
+            <p>
+Design parameters handled in this study: The joint type J_i and link length L_i are varied as design parameters.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/params.png" class="img-fluid">
+              </div>
+            </div>
+            <p>
+Objective functions for multi-objective optimization: The left image shows end-effector reachability, while the right image shows necessary joint torque.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-6 offset-lg-3">
+                <img src="assets/img/objective.png" class="img-fluid">
+              </div>
+            </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Experiments: Multi-Objective Optimization of 6-DOF Manipulator</h4>
+            <p>
+Optimization results for a 6-DOF manipulator: The upper figure visualizes the sampling results, color-coded based on differences in the first four joint types. The lower figure presents a subset of the solutions, showing end-effector reachability, joint torque, and four postures generated by assigning random joint angles.
+            </p>
+            <p>
+  A general trend observed is that, even within the same joint structure, increasing reachability often results in placing two DOFs near the origin (shoulder), one Pitch or Roll joint at the intermediate position (elbow), and three DOFs at the end-effector (wrist).
+  The specific joint configurations are discussed below.
+  \textcolor{magenta}{PRRY} exhibits both high overall reachability and low required torque.
+  In particular, \textcolor{magenta}{PRRY} has low torque around the $y$-axis, while \textcolor{cyan}{RPPY} has low torque around the $x$-axis.
+  \textcolor{red}{RPYP} places the Yaw joint in the middle, allowing the end-effector to achieve various postures.
+  However, its reachability is reduced in positions close to the body.
+  This structure reflects a conflict between two motives, resulting in an indecisive configuration.
+  One aims to determine the 3D orientation with the initial RPY and place a Pitch joint in the middle.
+  The other seeks to allocate all three RPY degrees of freedom to the end-effector.
+  \textcolor{green}{YPPY} has two consecutive Pitch joints after a Yaw joint, making it susceptible to gravitational effects.
+  However, its overall reachability remains quite high.
+  This configuration is used in manipulators such as ALOHA, COBOTTA, and xArm 6.
+  Manipulators mounted on quadruped robot platforms like Boston Dynamics' Spot also share this structure.
+  \textcolor{orange}{YPPP} is the configuration adopted by ARX and myCobot.
+  Similar to \textcolor{green}{YPPY}, it is directly influenced by gravitational effects.
+  With three consecutive Pitch joints, its reachability is relatively low, but it offers the simplest and most intuitive kinematics.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-6dof.png" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Experiments: Multi-Objective Optimization of 7-DOF Manipulator</h4>
+            <p>
+Optimization results for a 7-DOF manipulator: The upper figure visualizes the sampling results, color-coded based on differences in the first four joint types. The lower figure presents a subset of the solutions, showing end-effector reachability, joint torque, and four postures generated by assigning random joint angles.
+            </p>
+            <p>
+  Overall, the trends observed in the 7-DOF case are somewhat different from those in the 6-DOF case.
+  While two degrees of freedom are concentrated near the origin (shoulder) and three degrees of freedom at the end-effector (wrist), as in the 6-DOF case, there are two distinct approaches for distributing the remaining two degrees of freedom: one where they are grouped around the elbow, dividing the entire linkage into a 1:1 ratio, and another where they are distributed more evenly in a 1:1:1 ratio.
+
+  The specific joint configurations are discussed below.
+  \textcolor{magenta}{PRRY} exhibits both high reachability and low required torque, consistent with the results from the 6-DOF case.
+  As the degrees of freedom at the end-effector increase, reachability improves, but the required torque also increases.
+  \textcolor{cyan}{YPRR} is a modification of the 6-DOF \textcolor{magenta}{PRRY} with an additional Yaw joint at the base.
+  Since the first Yaw joint does not experience significant torque, the required torque remains nearly the same as in the 6-DOF \textcolor{magenta}{PRRY}, while reachability is improved.
+  \textcolor{orange}{YPPP}, \textcolor{green}{YPPY}, and \textcolor{red}{YPYP} have simple and intuitive joint structures, but as in the 6-DOF case, are more directly affected by gravitational effects.
+  All three exhibit similar performance, but among them, \textcolor{red}{YPYP} has the lowest torque requirements.
+  \textcolor{red}{YPYP} is one of the most common structures in industrial robots, and manipulators such as Franka Emika Panda, Sawyer, and Kinova Gen3 adopt similar configurations.
+  Additionally, a robot with the \textcolor{lime}{YPRP} structure is the Robai Cyton Gamma.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-7dof.png" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- bibtex -->
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4 id="bibtex">Bibtex</h4>
+            <pre>
+@article{kawaharazuka2025manip,
+  author={K. Kawaharazuka and K. Yoneda and T. Hattori and S. Inoue and K. Okada},
+  title={Analysis of various manipulator configurations based on multi-objective black-box optimization},
+  journal={Advanced Robotics},
+  publisher={Taylor \& Francis},
+  doi={10.1080/01691864.2025.2607670},
+  year={2025},
+}
+            </pre>
+          </div>
+
+          <!-- contact -->
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1 mb-5">
+            <h4 id="contact">Contact</h4>
+            <p>
+            If you have any questions, please feel free to contact
+            <a href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a>.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
